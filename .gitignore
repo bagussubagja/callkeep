@@ -24,3 +24,7 @@ doc/api/
 .vscode
 android/gradle*
 example/ios/Podfile.lock
+
+# Swift Package Manager
+.build/
+.swiftpm/
